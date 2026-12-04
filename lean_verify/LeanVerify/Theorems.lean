@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms tachyo_reentrancy_blocked
+#print axioms tachyo_underpaid_rejected
+#print axioms tachyo_zero_owner_rejected
+#print axioms tachyo_mint_preserves_cap
+#print axioms tachyo_mint_conserves_supply_diff
+end LeanVerify
